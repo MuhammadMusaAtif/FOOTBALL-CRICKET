@@ -4,7 +4,11 @@
 A small desktop sports game written in C++ for an Object-Oriented Programming course. Play a 5-over cricket match or a 90-minute football match against the computer, all in a clickable Windows GUI.
 
 The game uses only the Windows API (GDI) that ships with Windows C++ compilers, so there are no external libraries to install.
-
+**1. Musa Atif — 70189551
+2. Syeda Abiha — 70189576
+3. Rohaan Farid — 70188904
+4. Awais Shahid — 70188881
+5. Noraiz Shakoor — 70188872**
 ## Features
 
 - **Cricket**: 5 overs per side, 10 wickets, coin toss, bat or bowl first, and a chase target in the second innings.
